@@ -24,8 +24,8 @@ spec:
         linkOnly: false
         firstBrokerLoginFlowAlias: first broker login
         config:
-          clientId: "<github-oauth-client-id>"
-          clientSecret: "<github-oauth-client-secret>"
+          clientId: "Ov23lixCjvwKKPkNRAzm"
+          clientSecret: "6bd6d03a87e7d5a922ea058747c0a46d98581049"
           defaultScope: "user:email"
     clients:
       - clientId: rhdh
@@ -35,10 +35,10 @@ spec:
         protocol: openid-connect
         publicClient: false
         redirectUris:
-          - "https://rhdh.apps.cluster-<GUID>.dynamic.redhatworkshops.io/api/auth/*"
-        rootUrl: "https://rhdh.apps.cluster-<GUID>.dynamic.redhatworkshops.io"
-        adminUrl: "https://rhdh.apps.cluster-<GUID>.dynamic.redhatworkshops.io"
-        baseUrl: "https://rhdh.apps.cluster-<GUID>.dynamic.redhatworkshops.io"
+          - "https://keycloak-rhdh-operator.apps.cluster-8nv6p.dyn.redhatworkshops.io/api/auth/*"
+        rootUrl: "https://rhdh.apps.cluster-8nv6p.dyn.redhatworkshops.io"
+        adminUrl: "https://rhdh.apps.cluster-8nv6p.dyn.redhatworkshops.io"
+        baseUrl: "https://rhdh.apps.cluster-8nv6p.dyn.redhatworkshops.io"
         webOrigins:
           - "+"
         secret: "developer-hub-secret"
